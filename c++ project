@@ -1,0 +1,66 @@
+📘 Bank Management System in C++
+  
+📝 Description
+The Bank Management System is a console-based application written in C++ that allows users to manage bank accounts and transactions efficiently.
+
+This project demonstrates core C++ concepts like classes, objects, file handling, and OOP principles in a practical scenario. Users can create accounts, deposit or withdraw money, view account details, and track transactions.
+
+All account information is stored in files, ensuring persistent storage. This makes it a realistic simulation of a small banking system that can be extended further with advanced features.
+
+Key learning outcomes include:
+
+Understanding object-oriented programming in C++
+
+Practicing file I/O for persistent storage
+
+Implementing menu-driven applications
+
+Learning basic data validation and error handling
+
+🎯 Features
+
+Create new bank accounts
+
+Deposit money into accounts
+
+Withdraw money from accounts
+
+Check account balance
+
+Display all account holders
+
+File-based storage for persistent data
+
+🛠 Technologies Used
+
+C++ Programming Language
+
+Object-Oriented Programming (classes & objects)
+
+File Handling (read/write account data)
+
+GCC or any C++ Compiler
+
+🚀 How to Run the Project
+
+Clone the repository:
+
+git clone https://github.com/yourusername/bank-management-system-cpp.git
+
+Navigate to the project folder:
+
+cd bank-management-system-cpp
+
+Compile the program:
+
+g++ main.cpp -o bank
+
+Run the program:
+
+./bank
+📂 Project Structure
+Bank-Management-System/
+│
+├── main.cpp         # Main C++ program
+├── accounts.txt     # File storing account records
+└── README.md        # Project documentation
